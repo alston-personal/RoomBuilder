@@ -1,0 +1,82 @@
+###############################################################################
+# UNITY PROJECT .GITATTRIBUTES – OPTIMIZED FOR CROSS-PLATFORM DEVELOPMENT
+###############################################################################
+
+# ---------------------------------------------------------------------------
+# 1. Text files — force LF (Unix) for consistent cross-platform behavior
+# ---------------------------------------------------------------------------
+*           text eol=lf
+
+# Unity text-based assets
+*.meta      text eol=lf
+*.asset     text eol=lf
+*.unity     text eol=lf
+*.prefab    text eol=lf
+*.mat       text eol=lf
+*.anim      text eol=lf
+*.shader    text eol=lf
+*.cginc     text eol=lf
+
+# C# Scripts
+*.cs        text eol=lf
+
+# Project config files
+*.json      text eol=lf
+*.asmdef    text eol=lf
+*.asmref    text eol=lf
+*.xml       text eol=lf
+*.yaml      text eol=lf
+*.txt       text eol=lf
+*.md        text eol=lf
+
+# Solution & project files
+*.sln       text eol=lf
+*.slnx      text eol=lf
+*.csproj    text eol=lf
+
+
+# ---------------------------------------------------------------------------
+# 2. Binary files (NEVER convert line endings)
+# ---------------------------------------------------------------------------
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.bmp       binary
+*.tga       binary
+*.tif       binary
+*.tiff      binary
+
+*.mp3       binary
+*.wav       binary
+*.ogg       binary
+*.mp4       binary
+*.mov       binary
+
+*.fbx       binary
+*.obj       binary
+*.blend     binary
+*.3ds       binary
+
+*.dll       binary
+*.so        binary
+*.a         binary
+
+*.zip       binary
+*.7z        binary
+*.unitypackage binary
+
+
+# ---------------------------------------------------------------------------
+# 3. Git LFS support (optional but recommended)
+# Uncomment if your project uses large assets
+# ---------------------------------------------------------------------------
+#*.psd      filter=lfs diff=lfs merge=lfs -text
+#*.fbx      filter=lfs diff=lfs merge=lfs -text
+#*.wav      filter=lfs diff=lfs merge=lfs -text
+#*.png      filter=lfs diff=lfs merge=lfs -text
+
+
+###############################################################################
+# END OF FILE
+###############################################################################
